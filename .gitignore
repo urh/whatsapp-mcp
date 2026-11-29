@@ -1,0 +1,9 @@
+whatsapp-bridge/store/
+whatsapp-bridge/outgoing/
+whatsapp-bridge/whatsapp-client*
+whatsapp-mcp-server/.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
